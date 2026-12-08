@@ -1,4 +1,4 @@
-# Detective Intelligence – AI-Based Crime Pattern Analysis
+# Detective Intelligent Crime Pattern Analysis and Prediction System
 
 ## 📌 Project Overview
 Detective Intelligence is a Python-based crime data analysis project that uses data visualization and machine learning to explore historical crime patterns and trends. The project aims to support data-driven understanding of crime records.
@@ -21,8 +21,6 @@ Detective Intelligence is a Python-based crime data analysis project that uses d
 ```text
 Detective_Intelligence/
 │
-├── app.py
-├── requirements.txt
 ├── README.md
 │
 ├── dataset/
@@ -30,16 +28,8 @@ Detective_Intelligence/
 │
 ├── notebooks/
 │   └── crime_analysis.ipynb
-│
-├── models/
-│   ├── regression_model.pkl
-│   ├── classification_model.pkl
-│   └── clustering_model.pkl
-│
-└── src/
-    ├── preprocessing.py
-    ├── visualization.py
-    └── prediction.py
+
+
 ```
 
 ## 🔄 Workflow
@@ -57,11 +47,7 @@ Detective_Intelligence/
 
 *The final models and evaluation metrics will be documented after implementation and testing.*
 
-## 🚀 Run the Project
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+
 
 ## 📊 Expected Application Features
 - Crime data dashboard
