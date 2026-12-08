@@ -6,16 +6,20 @@ Detective Intelligence is a Python-based crime data analysis project that uses d
 ## 🎯 Objectives
 - Analyze historical crime data.
 - Identify crime trends by time and location.
-- Visualize crime patterns using interactive charts.
+- Visualize crime patterns.
 - Apply machine learning techniques to explore crime data.
-- Build an interactive Streamlit application.
+
+## 📊 Dataset
+The crime dataset used in this project is available on Google Drive.
+
+[📥 Download Crime Dataset](https://drive.google.com/file/d/1d63NThKhkDaP-wDeTeCg72iSwnlc8A-d/view?usp=drive_link)
 
 ## 🛠️ Technologies Used
 - Python
 - Pandas, NumPy
 - Matplotlib, Seaborn, Plotly
 - Scikit-learn
-- Streamlit
+- Jupyter Notebook
 
 ## 📂 Project Structure
 ```text
@@ -26,10 +30,8 @@ Detective_Intelligence/
 ├── dataset/
 │   └── crime_data.csv
 │
-├── notebooks/
-│   └── crime_analysis.ipynb
-
-
+└── notebooks/
+    └── crime_analysis.ipynb
 ```
 
 ## 🔄 Workflow
@@ -38,7 +40,6 @@ Detective_Intelligence/
 3. Perform exploratory data analysis (EDA).
 4. Visualize crime trends and patterns.
 5. Train and evaluate suitable machine learning models.
-6. Develop the interactive Streamlit application.
 
 ## 🤖 Machine Learning
 - **Regression:** Explore crime-count trends using aggregated historical data.
@@ -47,11 +48,9 @@ Detective_Intelligence/
 
 *The final models and evaluation metrics will be documented after implementation and testing.*
 
-
-
-## 📊 Expected Application Features
-- Crime data dashboard
+## 📈 Analysis Features
 - Crime trend analysis
+- Time-based crime analysis
 - Location-based visualizations
 - Machine learning analysis
 - Dataset exploration
